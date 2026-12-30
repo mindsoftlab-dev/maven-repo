@@ -1,7 +1,7 @@
 # MindSoft Android SDK Maven Repository
 
 MindSoft 안드로이드 SDK를 Gradle 의존성으로 배포하는 **공개 Maven 저장소**입니다.
-보호판(DexGuard) AAR 을 Maven 레이아웃으로 호스팅하며, 소비 앱은 **토큰 없이** 좌표로 의존합니다.
+소비 앱은 **토큰 없이** 좌표로 의존합니다.
 
 ## 사용법 (연동 앱)
 
@@ -30,7 +30,7 @@ implementation "io.mindsoftware:wm-sdk:<version>"
 
 | groupId | artifactId | 설명 |
 |---|---|---|
-| `io.mindsoftware` | `wm-sdk` | wm-sdk (보호판 AAR) |
+| `io.mindsoftware` | `wm-sdk` | Watermelon SDK |
 
 ## 레이아웃
 
